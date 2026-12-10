@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Chọn kỹ thuật khai thác theo phản hồi</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="559" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Chọn kỹ thuật khai thác theo phản hồi</text>
+<g class="o">
+<rect x="30" y="230" width="220" height="90" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="140.0" y="269.4" font-size="16" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Trang trả lại</tspan></text>
+<text x="140.0" y="291.8" font-size="16" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">cho bạn cái gì?</tspan></text>
+</g>
+<g class="o">
+<rect x="300" y="70" width="360" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="480.0" y="110.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Kết quả truy vấn hiện trên trang</text>
+</g>
+<g class="o">
+<rect x="710" y="70" width="340" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="880.0" y="99.2" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">UNION</tspan></text>
+<text x="880.0" y="121.0" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Nhanh nhất: cả bảng trong một request</tspan></text>
+</g>
+<polyline points="250,275.0 275,275.0 275,105 297,105" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="663,105 707,105" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="300" y="158" width="360" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="480.0" y="198.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Thông báo lỗi của cơ sở dữ liệu</text>
+</g>
+<g class="o">
+<rect x="710" y="158" width="340" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="880.0" y="187.2" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Error-based</tspan></text>
+<text x="880.0" y="208.9" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Nhanh: mỗi request một đoạn dữ liệu</tspan></text>
+</g>
+<polyline points="250,275.0 275,275.0 275,193 297,193" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="663,193 707,193" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="300" y="246" width="360" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="480.0" y="286.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Trang khác nhau khi đúng hay sai</text>
+</g>
+<g class="o">
+<rect x="710" y="246" width="340" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="880.0" y="275.2" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Blind đúng/sai</tspan></text>
+<text x="880.0" y="296.9" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Khoảng 7 request cho mỗi ký tự</tspan></text>
+</g>
+<polyline points="250,275.0 275,275.0 275,281 297,281" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="663,281 707,281" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="300" y="334" width="360" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="480.0" y="374.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Chỉ khác nhau khi có lỗi</text>
+</g>
+<g class="o">
+<rect x="710" y="334" width="340" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="880.0" y="363.2" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Lỗi có điều kiện</tspan></text>
+<text x="880.0" y="384.9" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Tốc độ như blind đúng/sai</tspan></text>
+</g>
+<polyline points="250,275.0 275,275.0 275,369 297,369" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="663,369 707,369" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="300" y="422" width="360" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="480.0" y="462.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Không khác gì cả</text>
+</g>
+<g class="o">
+<rect x="710" y="422" width="340" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="880.0" y="451.2" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Thời gian, hoặc out-of-band</tspan></text>
+<text x="880.0" y="472.9" font-size="14.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Chậm nhất</tspan></text>
+</g>
+<polyline points="250,275.0 275,275.0 275,457 297,457" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="663,457 707,457" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<text x="30" y="530" font-size="14" fill="#475569" xml:space="preserve">Luôn thử từ trên xuống: trang vẫn in lỗi thì error-based xong trong vài request, khỏi dò thời gian.</text>
+</svg>

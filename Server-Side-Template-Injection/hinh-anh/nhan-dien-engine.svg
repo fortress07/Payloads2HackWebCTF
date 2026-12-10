@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="690" viewBox="0 0 1180 690" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Cây nhận diện template engine</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1179" height="689" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Cây nhận diện template engine</text>
+<g class="o">
+<rect x="480" y="70" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="91.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{7*'7'}}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">7777777</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="70" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="91.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Jinja2 hoặc Tornado</tspan></text>
+</g>
+<polyline points="833,87.0 877,87.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="112" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="133.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{7*'7'}}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="112" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="133.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Twig hoặc Nunjucks</tspan></text>
+</g>
+<polyline points="833,129.0 877,129.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="154" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="175.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Lỗi <tspan font-family="Consolas, Menlo, 'Courier New', monospace">Could not parse the remainder</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="154" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="175.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Django</tspan></text>
+</g>
+<polyline points="833,171.0 877,171.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="196" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="217.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Lỗi <tspan font-family="Consolas, Menlo, 'Courier New', monospace">Parse error on line 1</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="196" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="217.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Handlebars</tspan></text>
+</g>
+<polyline points="833,213.0 877,213.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="238" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="259.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">${7*'7'}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">7777777</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="238" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="259.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Mako</tspan></text>
+</g>
+<polyline points="833,255.0 877,255.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="280" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="301.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">&lt;%= 7*7 %&gt;</tspan> cũng ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="280" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="301.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Lodash</tspan></text>
+</g>
+<polyline points="833,297.0 877,297.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="322" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="343.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Không rơi vào hai trường hợp trên</text>
+</g>
+<g class="o">
+<rect x="880" y="322" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="343.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Freemarker, engine Java khác</tspan></text>
+</g>
+<polyline points="833,339.0 877,339.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="364" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="385.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">&lt;%= "a".upcase %&gt;</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">A</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="364" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="385.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Ruby ERB</tspan></text>
+</g>
+<polyline points="833,381.0 877,381.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="406" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="427.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Không ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">A</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="406" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="427.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">EJS hoặc Lodash</tspan></text>
+</g>
+<polyline points="833,423.0 877,423.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="448" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="469.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">#{7*7}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="448" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="469.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Pug</tspan></text>
+</g>
+<polyline points="833,465.0 877,465.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="490" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="511.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{7*7}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="490" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="511.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Smarty</tspan></text>
+</g>
+<polyline points="833,507.0 877,507.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="532" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="553.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">[[${7*7}]]</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="532" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="553.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Thymeleaf</tspan></text>
+</g>
+<polyline points="833,549.0 877,549.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="480" y="574" width="350" height="34" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="655.0" y="595.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">@(7*7)</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<g class="o">
+<rect x="880" y="574" width="270" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="1015.0" y="595.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">ASP.NET Razor</tspan></text>
+</g>
+<polyline points="833,591.0 877,591.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="290" width="170" height="80" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="115.0" y="324.8" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Gửi lần lượt</tspan></text>
+<text x="115.0" y="345.8" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">từng biểu thức</tspan></text>
+</g>
+<polyline points="200,330.0 215,330.0 215,108.0 237,108.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<g class="o">
+<rect x="240" y="88.0" width="200" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="340.0" y="112.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{7*7}}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<polyline points="440,108.0 458,108.0 458,87.0 477,87.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,108.0 458,108.0 458,129.0 477,129.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="200,330.0 215,330.0 215,192.0 237,192.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<g class="o">
+<rect x="240" y="172.0" width="200" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="340.0" y="196.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{7*7}}</tspan> báo lỗi</text>
+</g>
+<polyline points="440,192.0 458,192.0 458,171.0 477,171.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,192.0 458,192.0 458,213.0 477,213.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="200,330.0 215,330.0 215,297.0 237,297.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<g class="o">
+<rect x="240" y="277.0" width="200" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="340.0" y="301.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">${7*7}</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<polyline points="440,297.0 458,297.0 458,255.0 477,255.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,297.0 458,297.0 458,297.0 477,297.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,297.0 458,297.0 458,339.0 477,339.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="200,330.0 215,330.0 215,402.0 237,402.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<g class="o">
+<rect x="240" y="382.0" width="200" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="340.0" y="406.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">&lt;%= 7*7 %&gt;</tspan> ra <tspan font-family="Consolas, Menlo, 'Courier New', monospace">49</tspan></text>
+</g>
+<polyline points="440,402.0 458,402.0 458,381.0 477,381.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,402.0 458,402.0 458,423.0 477,423.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="200,330.0 215,330.0 215,528.0 237,528.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<g class="o">
+<rect x="240" y="508.0" width="200" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="340.0" y="532.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Cú pháp khác ra 49</text>
+</g>
+<polyline points="440,528.0 458,528.0 458,465.0 477,465.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,528.0 458,528.0 458,507.0 477,507.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,528.0 458,528.0 458,549.0 477,549.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<polyline points="440,528.0 458,528.0 458,591.0 477,591.0" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="30" y="630" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Phân biệt tiếp: </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{self}}</tspan> ra TemplateReference là Jinja2.  <tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{_self}}</tspan> ra tên template là Twig.</text>
+<text x="30" y="654" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{range.constructor("return 1+1")()}}</tspan> ra 2 là Nunjucks.  <tspan font-family="Consolas, Menlo, 'Courier New', monospace">{{7|add:7}}</tspan> ra 14 là Django.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470" viewBox="0 0 1080 470" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Đưa mã vào một tệp trên server rồi include nó</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="469" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Đưa mã vào một tệp trên server rồi include nó</text>
+<text x="30" y="82" font-size="15" fill="#475569" xml:space="preserve" font-weight="700">Bước 1: đưa mã PHP vào một tệp</text>
+<g class="o">
+<rect x="30" y="96" width="440" height="58" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="44" y="119.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Tải ảnh chứa mã lên</tspan></text>
+<text x="44" y="140.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">uploads/avatar.gif</tspan></text>
+</g>
+<polyline points="473,125 556,254.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="168" width="440" height="58" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="44" y="191.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Ghi mã vào session</tspan></text>
+<text x="44" y="212.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">/tmp/sess_ID</tspan></text>
+</g>
+<polyline points="473,197 556,254.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="240" width="440" height="58" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="44" y="263.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Ghi mã vào log qua User-Agent</tspan></text>
+<text x="44" y="284.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">/var/log/apache2/access.log</tspan></text>
+</g>
+<polyline points="473,269 556,254.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="312" width="440" height="58" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="44" y="335.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">pearcmd.php tự ghi tệp</tspan></text>
+<text x="44" y="356.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">/tmp/x.php</tspan></text>
+</g>
+<polyline points="473,341 556,254.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="384" width="440" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="44" y="407.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chuỗi filter: tự sinh mã, không cần tệp</tspan></text>
+<text x="44" y="428.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">php://filter/convert.iconv...</tspan></text>
+</g>
+<polyline points="473,413 556,254.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="560" y="196" width="240" height="116" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<path d="M560,246 V206 Q560,196 570,196 H790 Q800,196 800,206 V246 Z" fill="#d97706"/>
+<text x="680.0" y="217" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Bước 2: include</text>
+<text x="680.0" y="236" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">tệp đó qua LFI</text>
+<text x="680.0" y="283.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">?page=/tmp/sess_ID</tspan></text>
+</g>
+<polyline points="803,254.0 857,254.0" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<g class="o">
+<rect x="860" y="206" width="190" height="96" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M860,237 V216 Q860,206 870,206 H1040 Q1050,206 1050,216 V237 Z" fill="#dc2626"/>
+<text x="955.0" y="227" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Mã PHP chạy</text>
+<text x="955.0" y="263.9" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#dc2626" font-weight="700">RCE</tspan></text>
+<text x="955.0" y="285.6" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">gọi lệnh tuỳ ý</text>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Server làm cầu nối vào mạng nội bộ</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1099" height="539" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Server làm cầu nối vào mạng nội bộ</text>
+<rect x="290" y="66" width="790" height="450" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="8 6"/>
+<text x="1066" y="506" font-size="13.5" fill="#475569" xml:space="preserve" font-weight="700" text-anchor="end">Bên trong: chỉ server với tới được</text>
+<g class="o">
+<rect x="30" y="220" width="200" height="100" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="130.0" y="264.8" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Bạn</tspan></text>
+<text x="130.0" y="285.8" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">ở ngoài Internet</text>
+</g>
+<g class="o">
+<rect x="330" y="210" width="240" height="120" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="450.0" y="255.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Web server</tspan></text>
+<text x="450.0" y="274.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">có lỗi SSRF</tspan></text>
+<text x="450.0" y="293.6" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">?url=http://127.0.0.1/admin</tspan></text>
+</g>
+<g class="o">
+<rect x="680" y="84" width="380" height="56" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="694" y="106.9" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Trang quản trị chỉ cho localhost</tspan></text>
+<text x="694" y="126.5" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">http://127.0.0.1/admin</tspan></text>
+</g>
+<polyline points="573,270 677,112" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#m-xanh)"/>
+<g class="o">
+<rect x="680" y="154" width="380" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="694" y="176.9" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Redis không mật khẩu</tspan></text>
+<text x="694" y="196.5" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">gopher://127.0.0.1:6379/_...</tspan></text>
+</g>
+<polyline points="573,270 677,182" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#m-xanh)"/>
+<g class="o">
+<rect x="680" y="224" width="380" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="694" y="246.9" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">PHP-FPM</tspan></text>
+<text x="694" y="266.5" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">gopher://127.0.0.1:9000/_...</tspan></text>
+</g>
+<polyline points="573,270 677,252" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#m-xanh)"/>
+<g class="o">
+<rect x="680" y="294" width="380" height="56" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="694" y="316.9" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Container khác trong mạng Docker</tspan></text>
+<text x="694" y="336.5" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">http://api:8080/internal</tspan></text>
+</g>
+<polyline points="573,270 677,322" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#m-xanh)"/>
+<g class="o">
+<rect x="680" y="364" width="380" height="56" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="694" y="386.9" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Cloud metadata</tspan></text>
+<text x="694" y="406.5" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">http://169.254.169.254/...</tspan></text>
+</g>
+<polyline points="573,270 677,392" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#m-xanh)"/>
+<g class="o">
+<rect x="680" y="434" width="380" height="56" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="694" y="456.9" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Tệp trên chính server</tspan></text>
+<text x="694" y="476.5" font-size="13.5" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">file:///etc/passwd</tspan></text>
+</g>
+<polyline points="573,270 677,462" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#m-xanh)"/>
+<polyline points="233,256 327,256" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<text x="280" y="246" font-size="13" fill="#475569" xml:space="preserve" font-weight="700" text-anchor="middle" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round" paint-order="stroke">1. Gửi URL</text>
+<polyline points="327,290 233,290" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m-xam)"/>
+<text x="280" y="310" font-size="13" fill="#475569" xml:space="preserve" font-weight="700" text-anchor="middle" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round" paint-order="stroke">3. Kết quả</text>
+<text x="450" y="354" font-size="13" fill="#0369a1" xml:space="preserve" font-weight="700" text-anchor="middle" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round" paint-order="stroke">2. Server tự gửi request vào trong</text>
+<polyline points="130,218 130,120 282,120" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M276,112 L292,128 M292,112 L276,128" stroke="#dc2626" stroke-width="3"/>
+<text x="30" y="108" font-size="13.5" fill="#dc2626" xml:space="preserve" font-weight="700">Gọi thẳng vào trong: bị chặn</text>
+</svg>

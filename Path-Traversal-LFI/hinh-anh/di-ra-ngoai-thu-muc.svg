@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470" viewBox="0 0 1080 470" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Đi ngược ra khỏi thư mục được phép bằng ../</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="469" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Đi ngược ra khỏi thư mục được phép bằng ../</text>
+<polyline points="124,113 124,146 168,146" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<polyline points="184,159 184,192 228,192" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<polyline points="124,113 124,238 168,238" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<polyline points="184,251 184,284 228,284" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<polyline points="244,297 244,330 288,330" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<polyline points="304,343 304,376 348,376" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<polyline points="364,389 364,422 408,422" fill="none" stroke="#cbd5e1" stroke-width="1.6"/>
+<g class="o">
+<rect x="110" y="87" width="30" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="125.0" y="104.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">/</tspan></text>
+</g>
+<g class="o">
+<rect x="170" y="133" width="47" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="193.5" y="150.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">etc</tspan></text>
+</g>
+<g class="o">
+<rect x="230" y="179" width="72" height="26" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="266.0" y="196.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">passwd</tspan></text>
+</g>
+<g class="o">
+<rect x="170" y="225" width="47" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="193.5" y="242.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">var</tspan></text>
+</g>
+<g class="o">
+<rect x="230" y="271" width="47" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="253.5" y="288.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">www</tspan></text>
+</g>
+<g class="o">
+<rect x="290" y="317" width="56" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="318.0" y="334.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">html</tspan></text>
+</g>
+<g class="o">
+<rect x="350" y="363" width="64" height="26" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="382.0" y="380.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">files</tspan></text>
+</g>
+<g class="o">
+<rect x="410" y="409" width="114" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="467.0" y="426.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">bao-cao.pdf</tspan></text>
+</g>
+<text x="426" y="381" font-size="13.5" fill="#15803d" xml:space="preserve" font-weight="700">thư mục ứng dụng cho đọc</text>
+<text x="314" y="197" font-size="13.5" fill="#dc2626" xml:space="preserve" font-weight="700">tệp bạn muốn đọc</text>
+<path d="M346,376 C304,370 250,344 284,333" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m-do)"/>
+<text x="232" y="358.0" font-size="14" fill="#dc2626" xml:space="preserve" font-weight="700" font-family="Consolas, Menlo, 'Courier New', monospace" text-anchor="end">../</text>
+<path d="M286,330 C244,324 190,298 224,287" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m-do)"/>
+<text x="172" y="312.0" font-size="14" fill="#dc2626" xml:space="preserve" font-weight="700" font-family="Consolas, Menlo, 'Courier New', monospace" text-anchor="end">../</text>
+<path d="M226,284 C184,278 130,252 164,241" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m-do)"/>
+<text x="112" y="266.0" font-size="14" fill="#dc2626" xml:space="preserve" font-weight="700" font-family="Consolas, Menlo, 'Courier New', monospace" text-anchor="end">../</text>
+<path d="M166,238 C124,232 70,114 104,103" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m-do)"/>
+<text x="52" y="174.0" font-size="14" fill="#dc2626" xml:space="preserve" font-weight="700" font-family="Consolas, Menlo, 'Courier New', monospace" text-anchor="end">../</text>
+<polyline points="124,114 124,146 167,146" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#m-do)"/>
+<polyline points="184,160 184,192 227,192" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#m-do)"/>
+<g class="o">
+<rect x="620" y="72" width="430" height="370" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<path d="M620,103 V82 Q620,72 630,72 H1040 Q1050,72 1050,82 V103 Z" fill="#0284c7"/>
+<text x="835.0" y="93" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Server ghép đường dẫn</text>
+<text x="634" y="170.3" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">/var/www/html/files/</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">../../../../etc/passwd</tspan></text>
+<text x="634" y="194.1" font-size="14" fill="#0f172a" xml:space="preserve"></text>
+<text x="634" y="217.9" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">files/..</tspan><tspan x="726.0">thành</tspan><tspan x="784.0" font-family="Consolas, Menlo, 'Courier New', monospace">/var/www/html</tspan></text>
+<text x="634" y="241.7" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">html/..</tspan><tspan x="726.0">thành</tspan><tspan x="784.0" font-family="Consolas, Menlo, 'Courier New', monospace">/var/www</tspan></text>
+<text x="634" y="265.5" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">www/..</tspan><tspan x="726.0">thành</tspan><tspan x="784.0" font-family="Consolas, Menlo, 'Courier New', monospace">/var</tspan></text>
+<text x="634" y="289.3" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">var/..</tspan><tspan x="726.0">thành</tspan><tspan x="784.0" font-family="Consolas, Menlo, 'Courier New', monospace">/</tspan></text>
+<text x="634" y="313.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Kết quả: </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">/etc/passwd</tspan></text>
+<text x="634" y="336.9" font-size="14" fill="#0f172a" xml:space="preserve"></text>
+<text x="634" y="360.7" font-size="14" fill="#0f172a" xml:space="preserve">Lùi quá thư mục gốc thì vẫn đứng ở /,</text>
+<text x="634" y="384.5" font-size="14" fill="#0f172a" xml:space="preserve">nên cứ thêm thật nhiều ../ cho chắc.</text>
+</g>
+</svg>

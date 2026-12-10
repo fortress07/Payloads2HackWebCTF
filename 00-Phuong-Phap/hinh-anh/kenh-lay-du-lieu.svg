@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="676" viewBox="0 0 1000 676" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Chọn kênh lấy dữ liệu</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="675" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Chọn kênh lấy dữ liệu</text>
+<g class="o">
+<rect x="30" y="76" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="245.0" y="112.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Kết quả hiện ngay trong phản hồi?</text>
+</g>
+<g class="o">
+<rect x="540" y="76" width="430" height="62" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="755.0" y="101.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Kênh 1: Ngay trong phản hồi</tspan></text>
+<text x="755.0" y="122.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Nhớ xem phản hồi thô trong Burp</tspan></text>
+</g>
+<polyline points="463,107.0 537,107.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<text x="500.0" y="98.0" font-size="13" fill="#15803d" xml:space="preserve" font-weight="700" text-anchor="middle">Có</text>
+<polyline points="245.0,141 245.0,165" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<text x="255.0" y="158" font-size="13" fill="#dc2626" xml:space="preserve" font-weight="700">Không</text>
+<g class="o">
+<rect x="30" y="168" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="245.0" y="204.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Trang in thông báo lỗi chi tiết?</text>
+</g>
+<g class="o">
+<rect x="540" y="168" width="430" height="62" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="755.0" y="193.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Kênh 2: Qua thông báo lỗi</tspan></text>
+<text x="755.0" y="214.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Cố tình gây lỗi có chứa dữ liệu</tspan></text>
+</g>
+<polyline points="463,199.0 537,199.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<text x="500.0" y="190.0" font-size="13" fill="#15803d" xml:space="preserve" font-weight="700" text-anchor="middle">Có</text>
+<polyline points="245.0,233 245.0,257" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<text x="255.0" y="250" font-size="13" fill="#dc2626" xml:space="preserve" font-weight="700">Không</text>
+<g class="o">
+<rect x="30" y="260" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="245.0" y="296.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Trang khác nhau khi điều kiện đúng hay sai?</text>
+</g>
+<g class="o">
+<rect x="540" y="260" width="430" height="62" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="755.0" y="285.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Kênh 3: Qua khác biệt đúng/sai</tspan></text>
+<text x="755.0" y="306.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Dò từng ký tự, khoảng 7 request mỗi ký tự</tspan></text>
+</g>
+<polyline points="463,291.0 537,291.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<text x="500.0" y="282.0" font-size="13" fill="#15803d" xml:space="preserve" font-weight="700" text-anchor="middle">Có</text>
+<polyline points="245.0,325 245.0,349" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<text x="255.0" y="342" font-size="13" fill="#dc2626" xml:space="preserve" font-weight="700">Không</text>
+<g class="o">
+<rect x="30" y="352" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="245.0" y="388.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Bắt server chờ được khi điều kiện đúng?</text>
+</g>
+<g class="o">
+<rect x="540" y="352" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="755.0" y="377.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Kênh 4: Qua thời gian phản hồi</tspan></text>
+<text x="755.0" y="398.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Chậm nhất, giữ độ trễ nhỏ 1 đến 2 giây</tspan></text>
+</g>
+<polyline points="463,383.0 537,383.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<text x="500.0" y="374.0" font-size="13" fill="#15803d" xml:space="preserve" font-weight="700" text-anchor="middle">Có</text>
+<polyline points="245.0,417 245.0,441" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<text x="255.0" y="434" font-size="13" fill="#dc2626" xml:space="preserve" font-weight="700">Không</text>
+<g class="o">
+<rect x="30" y="444" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="245.0" y="480.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle">Máy đích ra được Internet?</text>
+</g>
+<g class="o">
+<rect x="540" y="444" width="430" height="62" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="755.0" y="469.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Kênh 5: Qua kết nối ra ngoài (OOB)</tspan></text>
+<text x="755.0" y="490.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Gửi qua HTTP hoặc DNS, cả chuỗi trong một lần</tspan></text>
+</g>
+<polyline points="463,475.0 537,475.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<text x="500.0" y="466.0" font-size="13" fill="#15803d" xml:space="preserve" font-weight="700" text-anchor="middle">Có</text>
+<polyline points="245.0,509 245.0,533" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<text x="255.0" y="526" font-size="13" fill="#dc2626" xml:space="preserve" font-weight="700">Không</text>
+<g class="o">
+<rect x="30" y="544" width="940" height="72" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="500.0" y="574.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Kênh 6: Khi máy đích không ra được Internet</tspan></text>
+<text x="500.0" y="595.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Ghi kết quả vào chỗ đọc được qua web: thư mục tĩnh, hồ sơ của bạn, bình luận, tính năng xem tệp...</tspan></text>
+</g>
+<text x="30" y="648" font-size="14" fill="#475569" xml:space="preserve">Kênh 3 và 4 phải dò từng ký tự. Máy đích ra được Internet thì thử kênh 5 sớm, nhanh hơn nhiều.</text>
+</svg>

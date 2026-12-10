@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470" viewBox="0 0 1080 470" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Dữ liệu trở thành template</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="469" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Dữ liệu trở thành template</text>
+<g class="o">
+<rect x="330" y="62" width="420" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="540.0" y="89.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Bạn gửi: </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">name=</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">{{7*7}}</tspan></text>
+</g>
+<g class="o">
+<rect x="30" y="128" width="500" height="36" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="280.0" y="151.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">An toàn: name chỉ là dữ liệu</tspan></text>
+</g>
+<g class="o">
+<rect x="30" y="180" width="500" height="92" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="44" y="211.3" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">render_template_string(</tspan></text>
+<text x="44" y="230.9" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">  "Xin chào {{ name }}",</tspan></text>
+<text x="44" y="250.5" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">  name=name)</tspan></text>
+</g>
+<polyline points="280,274 280,290" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="292" width="500" height="62" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="280.0" y="317.8" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Template: <tspan font-family="Consolas, Menlo, 'Courier New', monospace">Xin chào {{ name }}</tspan></text>
+<text x="280.0" y="338.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Dữ liệu: name = '{{7*7}}'</tspan></text>
+</g>
+<polyline points="280,356 280,372" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="374" width="500" height="62" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="280.0" y="399.8" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Trang hiện: </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">Xin chào {{7*7}}</tspan></text>
+<text x="280.0" y="420.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">in nguyên văn, không tính gì</tspan></text>
+</g>
+<g class="o">
+<rect x="550" y="128" width="500" height="36" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="800.0" y="151.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Có lỗi: name thành một phần của template</tspan></text>
+</g>
+<g class="o">
+<rect x="550" y="180" width="500" height="92" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="564" y="211.3" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">render_template_string(</tspan></text>
+<text x="564" y="230.9" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">  "Xin chào " + name)</tspan></text>
+<text x="564" y="250.5" font-size="14" fill="#0f172a" xml:space="preserve"></text>
+</g>
+<polyline points="800,274 800,290" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="550" y="292" width="500" height="62" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="800.0" y="317.8" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Template: <tspan font-family="Consolas, Menlo, 'Courier New', monospace">Xin chào </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">{{7*7}}</tspan></text>
+<text x="800.0" y="338.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">dữ liệu đã bị ghép vào template</tspan></text>
+</g>
+<polyline points="800,356 800,372" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="550" y="374" width="500" height="62" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="800.0" y="399.8" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Trang hiện: </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">Xin chào 49</tspan></text>
+<text x="800.0" y="420.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#dc2626" font-weight="700">engine đã tính biểu thức của bạn</tspan></text>
+</g>
+<polyline points="540,108 280,126" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="540,108 800,126" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+</svg>

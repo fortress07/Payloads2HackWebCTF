@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="590" viewBox="0 0 1040 590" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Các lớp kiểm tra của một chức năng tải lên</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1039" height="589" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Các lớp kiểm tra của một chức năng tải lên</text>
+<text x="30" y="84" font-size="14" fill="#475569" xml:space="preserve" font-weight="700">Lớp kiểm tra</text>
+<text x="262" y="84" font-size="14" fill="#475569" xml:space="preserve" font-weight="700">Server hỏi gì</text>
+<text x="644" y="84" font-size="14" fill="#475569" xml:space="preserve" font-weight="700">Cách vượt hay dùng</text>
+<g class="o">
+<rect x="30" y="100" width="210" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="135.0" y="138.2" font-size="15" fill="#0f172a" xml:space="preserve" font-weight="700" text-anchor="middle">1. Đuôi tệp</text>
+</g>
+<g class="o">
+<rect x="262" y="100" width="360" height="66" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="442.0" y="137.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Đuôi này có bị cấm không?</text>
+</g>
+<g class="o">
+<rect x="644" y="100" width="366" height="66" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="827.0" y="128.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">.phtml</tspan>, <tspan font-family="Consolas, Menlo, 'Courier New', monospace">.phar</tspan>, <tspan font-family="Consolas, Menlo, 'Courier New', monospace">.php.jpg</tspan></text>
+<text x="827.0" y="147.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">tuỳ cấu hình của server</tspan></text>
+</g>
+<polyline points="243,133 259,133" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="625,133 641,133" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="135,168 135,182" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="184" width="210" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="135.0" y="222.2" font-size="15" fill="#0f172a" xml:space="preserve" font-weight="700" text-anchor="middle">2. Content-Type</text>
+</g>
+<g class="o">
+<rect x="262" y="184" width="360" height="66" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="442.0" y="221.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Header có phải <tspan font-family="Consolas, Menlo, 'Courier New', monospace">image/png</tspan>?</text>
+</g>
+<g class="o">
+<rect x="644" y="184" width="366" height="66" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="827.0" y="212.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Sửa header trong Burp</text>
+<text x="827.0" y="231.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">server chỉ tin header bạn gửi</tspan></text>
+</g>
+<polyline points="243,217 259,217" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="625,217 641,217" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="135,252 135,266" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="268" width="210" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="135.0" y="306.2" font-size="15" fill="#0f172a" xml:space="preserve" font-weight="700" text-anchor="middle">3. Nội dung tệp</text>
+</g>
+<g class="o">
+<rect x="262" y="268" width="360" height="66" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="442.0" y="296.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Có phải ảnh thật không?</text>
+<text x="442.0" y="315.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">getimagesize()</tspan>, magic bytes</text>
+</g>
+<g class="o">
+<rect x="644" y="268" width="366" height="66" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="827.0" y="296.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">GIF89a</tspan> + mã PHP</text>
+<text x="827.0" y="315.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">PNG có chunk tEXt chứa mã</text>
+</g>
+<polyline points="243,301 259,301" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="625,301 641,301" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="135,336 135,350" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="352" width="210" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="135.0" y="390.2" font-size="15" fill="#0f172a" xml:space="preserve" font-weight="700" text-anchor="middle">4. Tên và nơi lưu</text>
+</g>
+<g class="o">
+<rect x="262" y="352" width="360" height="66" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="442.0" y="389.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Lưu vào đâu, có đổi tên không?</text>
+</g>
+<g class="o">
+<rect x="644" y="352" width="366" height="66" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="827.0" y="380.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">../</tspan> trong tên tệp</text>
+<text x="827.0" y="399.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">ghi ra ngoài thư mục tải lên</tspan></text>
+</g>
+<polyline points="243,385 259,385" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="625,385 641,385" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="135,420 135,434" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="30" y="436" width="210" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="135.0" y="474.2" font-size="15" fill="#0f172a" xml:space="preserve" font-weight="700" text-anchor="middle">5. Có được chạy không</text>
+</g>
+<g class="o">
+<rect x="262" y="436" width="360" height="66" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="442.0" y="473.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Đuôi này có được giao cho PHP?</text>
+</g>
+<g class="o">
+<rect x="644" y="436" width="366" height="66" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="827.0" y="464.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Tải lên <tspan font-family="Consolas, Menlo, 'Courier New', monospace">.htaccess</tspan>, <tspan font-family="Consolas, Menlo, 'Courier New', monospace">.user.ini</tspan></text>
+<text x="827.0" y="483.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">tự cấu hình cho thư mục</tspan></text>
+</g>
+<polyline points="243,469 259,469" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="625,469 641,469" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<polyline points="135,504 135,518" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="520" width="980" height="52" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="520.0" y="551.2" font-size="15" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Qua hết các lớp: </tspan>webshell chạy, gọi <tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#15803d" font-weight="700">?c=id</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="410" viewBox="0 0 1080 410" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Cấu trúc một JWT</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="409" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Cấu trúc một JWT</text>
+<g class="o">
+<rect x="30" y="64" width="1020" height="50" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="540.0" y="93.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">.</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#6d28d9" font-weight="700">eyJ1c2VyIjoiZ3Vlc3QiLCJyb2xlIjoidXNlciJ9</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">.</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#0369a1" font-weight="700">IkVpbtSshK3bSoxiPQyAazm9Y_f6C6s2QVnp2ux1hw4</tspan></text>
+</g>
+<g class="o">
+<rect x="30" y="138" width="320" height="196" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M30,169 V148 Q30,138 40,138 H340 Q350,138 350,148 V169 Z" fill="#dc2626"/>
+<text x="190.0" y="159" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Header</text>
+<text x="190.0" y="206.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{"alg":"HS256",</tspan></text>
+<text x="190.0" y="226.6" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">"typ":"JWT"}</tspan></text>
+<text x="190.0" y="246.5" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"></text>
+<text x="190.0" y="266.3" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Cách ký chữ ký.</text>
+<text x="190.0" y="286.2" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Do chính bạn gửi lên,</text>
+<text x="190.0" y="306.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">server dễ tin nhầm</text>
+</g>
+<g class="o">
+<rect x="380" y="138" width="320" height="196" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M380,169 V148 Q380,138 390,138 H690 Q700,138 700,148 V169 Z" fill="#7c3aed"/>
+<text x="540.0" y="159" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Payload</text>
+<text x="540.0" y="206.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{"user":"guest",</tspan></text>
+<text x="540.0" y="226.6" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">"role":"user"}</tspan></text>
+<text x="540.0" y="246.5" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"></text>
+<text x="540.0" y="266.3" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Dữ liệu về bạn.</text>
+<text x="540.0" y="286.2" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Chỉ là base64,</text>
+<text x="540.0" y="306.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">ai cũng đọc được</text>
+</g>
+<g class="o">
+<rect x="730" y="138" width="320" height="196" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<path d="M730,169 V148 Q730,138 740,138 H1040 Q1050,138 1050,148 V169 Z" fill="#0284c7"/>
+<text x="890.0" y="159" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Chữ ký</text>
+<text x="890.0" y="206.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">HMAC-SHA256(</tspan></text>
+<text x="890.0" y="226.6" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">header.payload,</tspan></text>
+<text x="890.0" y="246.5" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">khoá bí mật)</tspan></text>
+<text x="890.0" y="266.3" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"></text>
+<text x="890.0" y="286.2" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Sửa payload là</text>
+<text x="890.0" y="306.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">phải ký lại</text>
+</g>
+<text x="30" y="364" font-size="15" fill="#0f172a" xml:space="preserve" font-weight="700">Muốn đổi role thành admin, bạn cần khoá (bẻ được nếu khoá yếu),</text>
+<text x="30" y="390" font-size="14" fill="#475569" xml:space="preserve">hoặc server kiểm tra chữ ký sai cách: không kiểm tra, alg none, kid, jku, jwk, nhầm thuật toán.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="460" viewBox="0 0 1080 460" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Operator injection trong MongoDB</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="459" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Operator injection trong MongoDB</text>
+<g class="o">
+<rect x="30" y="64" width="1020" height="70" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="44" y="94.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Mã đăng nhập (Node.js)</tspan></text>
+<text x="44" y="113.7" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">db.collection('users').findOne({ username: req.body.username, password: req.body.password })</tspan></text>
+</g>
+<g class="o">
+<rect x="30" y="160" width="450" height="96" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="255.0" y="203.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Người dùng bình thường gửi</tspan></text>
+<text x="255.0" y="222.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{"username": "admin", "password": "123456"}</tspan></text>
+</g>
+<g class="o">
+<rect x="560" y="160" width="490" height="96" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="805.0" y="193.3" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">MongoDB tìm</tspan></text>
+<text x="805.0" y="212.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{username: "admin", password: "123456"}</tspan></text>
+<text x="805.0" y="232.5" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#64748b">Mật khẩu phải khớp đúng</tspan></text>
+</g>
+<polyline points="483,208 557,208" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="280" width="450" height="96" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="255.0" y="323.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Bạn gửi</tspan></text>
+<text x="255.0" y="342.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{"username": "admin", "password": </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">{"$ne": null}</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">}</tspan></text>
+</g>
+<g class="o">
+<rect x="560" y="280" width="490" height="96" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="805.0" y="313.3" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">MongoDB tìm</tspan></text>
+<text x="805.0" y="332.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">{username: "admin", password: </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">{$ne: null}</tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace">}</tspan></text>
+<text x="805.0" y="352.5" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan fill="#dc2626" font-weight="700">Mật khẩu khác null: luôn đúng, vào được admin</tspan></text>
+</g>
+<polyline points="483,328 557,328" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#m-do)"/>
+<g class="o">
+<rect x="30" y="396" width="1020" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="540.0" y="422.9" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-weight="700">Toán tử hay dùng:  </tspan><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">$ne</tspan> khác   <tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">$gt</tspan> lớn hơn   <tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">$regex</tspan> khớp mẫu, dò từng ký tự   <tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">$in</tspan> thuộc danh sách   <tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">$where</tspan> chạy JavaScript</text>
+</g>
+</svg>

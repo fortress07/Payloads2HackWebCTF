@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1072" height="350" viewBox="0 0 1072 350" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Quy trình làm một bài CTF Web</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1071" height="349" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Quy trình làm một bài CTF Web</text>
+<g class="o">
+<rect x="30" y="74" width="180" height="160" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<path d="M30,105 V84 Q30,74 40,74 H200 Q210,74 210,84 V105 Z" fill="#0284c7"/>
+<text x="120.0" y="95" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Bước 1: Đọc đề</text>
+<text x="120.0" y="164.2" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Tên bài, mô tả,</text>
+<text x="120.0" y="184.6" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">điểm, tệp đính kèm</text>
+</g>
+<polyline points="213,169.0 235,169.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="238" y="74" width="180" height="160" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<path d="M238,105 V84 Q238,74 248,74 H408 Q418,74 418,84 V105 Z" fill="#0284c7"/>
+<text x="328.0" y="95" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Bước 2: Dạo tính năng</text>
+<text x="328.0" y="154.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Dùng thử mọi nút,</text>
+<text x="328.0" y="174.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">ghi lại endpoint</text>
+<text x="328.0" y="194.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">và tham số</text>
+</g>
+<polyline points="421,169.0 443,169.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="446" y="74" width="180" height="160" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M446,105 V84 Q446,74 456,74 H616 Q626,74 626,84 V105 Z" fill="#7c3aed"/>
+<text x="536.0" y="95" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Bước 3: Lập giả thuyết</text>
+<text x="536.0" y="164.2" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Tính năng này</text>
+<text x="536.0" y="184.6" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">hay dính lỗi gì?</text>
+</g>
+<polyline points="629,169.0 651,169.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="654" y="74" width="180" height="160" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<path d="M654,105 V84 Q654,74 664,74 H824 Q834,74 834,84 V105 Z" fill="#d97706"/>
+<text x="744.0" y="95" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Bước 4: Thử rẻ trước</text>
+<text x="744.0" y="164.2" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Payload phát hiện</text>
+<text x="744.0" y="184.6" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">nhanh, ít request</text>
+</g>
+<polyline points="837,169.0 859,169.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="862" y="74" width="180" height="160" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<path d="M862,105 V84 Q862,74 872,74 H1032 Q1042,74 1042,84 V105 Z" fill="#16a34a"/>
+<text x="952.0" y="95" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Bước 5: Khai thác</text>
+<text x="952.0" y="154.1" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">Đi tới RCE hoặc</text>
+<text x="952.0" y="174.4" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">đọc dữ liệu,</text>
+<text x="952.0" y="194.7" font-size="14" fill="#0f172a" xml:space="preserve" text-anchor="middle">lấy flag</text>
+</g>
+<polyline points="744.0,237 744.0,272 536.0,272 536.0,239" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m-do)"/>
+<text x="640.0" y="296" font-size="14" fill="#dc2626" xml:space="preserve" font-weight="700" text-anchor="middle">Giả thuyết sai? Quay lại bước 3, chọn giả thuyết khác</text>
+<text x="30" y="330" font-size="14" fill="#475569" xml:space="preserve">Ghi chép mọi thứ đã thử: tránh lặp lại, và biết mình đang ở đâu khi bế tắc.</text>
+</svg>

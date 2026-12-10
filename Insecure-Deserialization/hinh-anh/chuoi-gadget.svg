@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="430" viewBox="0 0 1110 430" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Từ dữ liệu bạn gửi tới hàm nguy hiểm</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1109" height="429" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Từ dữ liệu bạn gửi tới hàm nguy hiểm</text>
+<g class="o">
+<rect x="30" y="76" width="150" height="140" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<path d="M30,107 V86 Q30,76 40,76 H170 Q180,76 180,86 V107 Z" fill="#d97706"/>
+<text x="105.0" y="97" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Dữ liệu bạn gửi</text>
+<text x="105.0" y="146.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">O:5:"Start"...</tspan></text>
+<text x="105.0" y="166.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">trong cookie,</text>
+<text x="105.0" y="185.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">tham số</text>
+</g>
+<polyline points="183,161.0 207,161.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="210" y="76" width="150" height="140" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<path d="M210,107 V86 Q210,76 220,76 H350 Q360,76 360,86 V107 Z" fill="#0284c7"/>
+<text x="285.0" y="97" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">unserialize()</text>
+<text x="285.0" y="156.4" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Dựng lại</text>
+<text x="285.0" y="176.0" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">đối tượng Start</text>
+</g>
+<polyline points="363,161.0 387,161.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="390" y="76" width="150" height="140" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<path d="M390,107 V86 Q390,76 400,76 H530 Q540,76 540,86 V107 Z" fill="#0284c7"/>
+<text x="465.0" y="97" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">__destruct()</text>
+<text x="465.0" y="156.4" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Tự chạy khi</text>
+<text x="465.0" y="176.0" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">đối tượng bị huỷ</text>
+</g>
+<polyline points="543,161.0 567,161.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="570" y="76" width="150" height="140" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M570,107 V86 Q570,76 580,76 H710 Q720,76 720,86 V107 Z" fill="#7c3aed"/>
+<text x="645.0" y="97" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Gadget 1</text>
+<text x="645.0" y="146.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Start nối chuỗi</text>
+<text x="645.0" y="166.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">với Middle:</text>
+<text x="645.0" y="185.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">__toString() chạy</text>
+</g>
+<polyline points="723,161.0 747,161.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="750" y="76" width="150" height="140" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M750,107 V86 Q750,76 760,76 H890 Q900,76 900,86 V107 Z" fill="#7c3aed"/>
+<text x="825.0" y="97" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Gadget 2</text>
+<text x="825.0" y="146.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">Middle gọi run(),</text>
+<text x="825.0" y="166.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">End không có:</text>
+<text x="825.0" y="185.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">__call() chạy</text>
+</g>
+<polyline points="903,161.0 927,161.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="930" y="76" width="150" height="140" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M930,107 V86 Q930,76 940,76 H1070 Q1080,76 1080,86 V107 Z" fill="#dc2626"/>
+<text x="1005.0" y="97" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Hàm nguy hiểm</text>
+<text x="1005.0" y="156.4" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace" fill="#dc2626" font-weight="700">shell_exec("id")</tspan></text>
+<text x="1005.0" y="176.0" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">chạy lệnh của bạn</text>
+</g>
+<text x="30" y="260" font-size="16" fill="#0f172a" xml:space="preserve" font-weight="700">Điểm vào tự chạy, theo từng ngôn ngữ</text>
+<g class="o">
+<rect x="30" y="276" width="250" height="128" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<path d="M30,307 V286 Q30,276 40,276 H270 Q280,276 280,286 V307 Z" fill="#64748b"/>
+<text x="155.0" y="297" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">PHP</text>
+<text x="155.0" y="340.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">__wakeup</tspan>, <tspan font-family="Consolas, Menlo, 'Courier New', monospace">__destruct</tspan></text>
+<text x="155.0" y="360.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">__toString</tspan>, <tspan font-family="Consolas, Menlo, 'Courier New', monospace">__call</tspan></text>
+<text x="155.0" y="379.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">và phar:// trên PHP 7</text>
+</g>
+<g class="o">
+<rect x="300" y="276" width="250" height="128" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<path d="M300,307 V286 Q300,276 310,276 H540 Q550,276 550,286 V307 Z" fill="#64748b"/>
+<text x="425.0" y="297" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Python</text>
+<text x="425.0" y="340.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">__reduce__</tspan></text>
+<text x="425.0" y="360.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">gọi được hàm bất kỳ,</text>
+<text x="425.0" y="379.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">khỏi cần tìm gadget</text>
+</g>
+<g class="o">
+<rect x="570" y="276" width="250" height="128" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<path d="M570,307 V286 Q570,276 580,276 H810 Q820,276 820,286 V307 Z" fill="#64748b"/>
+<text x="695.0" y="297" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Java</text>
+<text x="695.0" y="340.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">readObject</tspan></text>
+<text x="695.0" y="360.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">hashCode</tspan> khi dựng</text>
+<text x="695.0" y="379.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">lại HashMap</text>
+</g>
+<g class="o">
+<rect x="840" y="276" width="250" height="128" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<path d="M840,307 V286 Q840,276 850,276 H1080 Q1090,276 1090,286 V307 Z" fill="#64748b"/>
+<text x="965.0" y="297" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Node.js</text>
+<text x="965.0" y="340.7" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">_$$ND_FUNC$$_</tspan></text>
+<text x="965.0" y="360.2" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">thêm <tspan font-family="Consolas, Menlo, 'Courier New', monospace">()</tspan> để hàm</text>
+<text x="965.0" y="379.8" font-size="13.5" fill="#0f172a" xml:space="preserve" text-anchor="middle">tự chạy</text>
+</g>
+</svg>

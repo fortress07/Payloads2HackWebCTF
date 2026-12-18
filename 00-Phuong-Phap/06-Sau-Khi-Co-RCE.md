@@ -30,6 +30,8 @@ Nếu kết quả không in ra được, xem [Đưa dữ liệu ra ngoài](05-Du
 
 ## Tìm flag
 
+Trang [Tìm và lấy flag](09-Tim-Va-Lay-Flag.md) gom cách dò cho mọi trường hợp, kể cả khi bạn chưa có shell, kèm một lệnh dò trọn gói đã chạy thử. Mục này là bản rút gọn cho lúc đã chạy được lệnh.
+
 Những chỗ flag hay nằm, xếp từ hay gặp nhất:
 
 ```bash

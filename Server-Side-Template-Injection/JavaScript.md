@@ -74,7 +74,7 @@ Kết quả kiểm thử:
 | 3.1.9, 3.1.10 | Bị chặn | Chạy |
 | 7.0.2 | Bị chặn | Bị chặn |
 
-Cú pháp `settings[view options][...]` trong URL chỉ tạo được đối tượng lồng nhau khi server dùng bộ đọc hiểu ngoặc vuông (Express 4). Với Express 5, gửi bằng body JSON: `{"settings": {"view options": {"client": true, "escapeFunction": "..."}}}`. Hai tuỳ chọn này cũng là "đích đến" quen thuộc của [Prototype Pollution](../Prototype-Pollution/README.md).
+Cú pháp `settings[view options][...]` trong URL chỉ tạo được đối tượng lồng nhau khi server dùng bộ đọc hiểu ngoặc vuông (Express 4). Với Express 5, gửi bằng body JSON: `{"settings": {"view options": {"client": true, "escapeFunction": "..."}}}`. Hai tuỳ chọn này cũng là "đích đến" quen thuộc của Prototype Pollution (trang này sẽ có ở đợt 2).
 
 ## Pug
 

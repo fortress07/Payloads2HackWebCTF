@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="566" viewBox="0 0 1100 566" font-family="'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<title>Từ lỗ hổng tới flag: dò trước, lấy sau</title>
+<defs><marker id="m-xam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="m-do" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m-luc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m-xanh" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="m-tim" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m-vang" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="0.5" y="0.5" width="1099" height="565" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="44" font-size="21" fill="#0f172a" xml:space="preserve" font-weight="700">Từ lỗ hổng tới flag: dò trước, lấy sau</text>
+<text x="30" y="88" font-size="14" fill="#475569" xml:space="preserve" font-weight="700">Bạn đang có</text>
+<text x="346" y="88" font-size="14" fill="#475569" xml:space="preserve" font-weight="700">Dò flag ở đâu</text>
+<g class="o">
+<rect x="30" y="100" width="280" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="44" y="124.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chạy được lệnh shell</tspan></text>
+<text x="44" y="145.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">Command Injection, webshell</tspan></text>
+</g>
+<polyline points="313,130.0 343,130.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="346" y="100" width="400" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="360" y="124.8" font-size="14" fill="#0f172a" xml:space="preserve">Thư mục gốc, biến môi trường, tìm theo tên</text>
+<text x="360" y="145.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">ls -la /  env  find / -iname '*flag*'</tspan></text>
+</g>
+<polyline points="749,130.0 779,130.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="170" width="280" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="44" y="194.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chạy được mã Python, PHP, Node</tspan></text>
+<text x="44" y="215.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">SSTI, Deserialization</tspan></text>
+</g>
+<polyline points="313,200.0 343,200.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="346" y="170" width="400" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="360" y="194.8" font-size="14" fill="#0f172a" xml:space="preserve">Liệt kê và đọc bằng hàm của ngôn ngữ</text>
+<text x="360" y="215.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">glob('/*flag*')  os.environ  readdirSync</tspan></text>
+</g>
+<polyline points="749,200.0 779,200.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="240" width="280" height="60" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="44" y="264.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chỉ đọc được tệp</tspan></text>
+<text x="44" y="285.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">LFI, SSRF với file://</tspan></text>
+</g>
+<polyline points="313,270.0 343,270.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="346" y="240" width="400" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="360" y="264.8" font-size="14" fill="#0f172a" xml:space="preserve">Tệp ở gốc, tệp được mount vào, mã nguồn</text>
+<text x="360" y="285.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">/flag.txt  /proc/self/mountinfo</tspan></text>
+</g>
+<polyline points="749,270.0 779,270.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="310" width="280" height="60" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+<text x="44" y="334.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chỉ truy vấn được CSDL</tspan></text>
+<text x="44" y="355.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">SQL Injection, NoSQL Injection</tspan></text>
+</g>
+<polyline points="313,340.0 343,340.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="346" y="310" width="400" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="360" y="334.8" font-size="14" fill="#0f172a" xml:space="preserve">Bảng, schema, collection ngoài phần hệ thống</text>
+<text x="360" y="355.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">information_schema  sqlite_master</tspan></text>
+</g>
+<polyline points="749,340.0 779,340.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="380" width="280" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="44" y="404.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chạy JavaScript trên bot</tspan></text>
+<text x="44" y="425.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">XSS</tspan></text>
+</g>
+<polyline points="313,410.0 343,410.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="346" y="380" width="400" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="360" y="404.8" font-size="14" fill="#0f172a" xml:space="preserve">Cookie, localStorage, trang chỉ admin xem được</text>
+<text x="360" y="425.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">document.cookie  fetch('/admin')</tspan></text>
+</g>
+<polyline points="749,410.0 779,410.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="30" y="450" width="280" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="44" y="474.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Sửa được token phiên</tspan></text>
+<text x="44" y="495.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">JWT, cookie Flask</tspan></text>
+</g>
+<polyline points="313,480.0 343,480.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#m-xam)"/>
+<g class="o">
+<rect x="346" y="450" width="400" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="360" y="474.8" font-size="14" fill="#0f172a" xml:space="preserve">Đổi quyền thành admin rồi mở trang quản trị</text>
+<text x="360" y="495.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-family="Consolas, Menlo, 'Courier New', monospace">"role":"admin"  rồi  GET /admin</tspan></text>
+</g>
+<polyline points="749,480.0 779,480.0" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#m-luc)"/>
+<g class="o">
+<rect x="782" y="100" width="288" height="410" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<path d="M782,131 V110 Q782,100 792,100 H1060 Q1070,100 1070,110 V131 Z" fill="#16a34a"/>
+<text x="926.0" y="121" font-size="15" fill="#ffffff" xml:space="preserve" font-weight="700" text-anchor="middle">Đưa flag ra</text>
+<text x="796" y="182.9" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Thấy kết quả</tspan></text>
+<text x="796" y="208.8" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">In thẳng ra trang</tspan></text>
+<text x="796" y="234.8" font-size="14" fill="#0f172a" xml:space="preserve"></text>
+<text x="796" y="260.6" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chỉ thấy một dòng, hoặc lỗi</tspan></text>
+<text x="796" y="286.6" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">Gộp các dòng, nhét flag vào lỗi</tspan></text>
+<text x="796" y="312.4" font-size="14" fill="#0f172a" xml:space="preserve"></text>
+<text x="796" y="338.4" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Chỉ thấy đúng/sai, thời gian</tspan></text>
+<text x="796" y="364.2" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">Dò từng ký tự bằng script nhỏ</tspan></text>
+<text x="796" y="390.1" font-size="14" fill="#0f172a" xml:space="preserve"></text>
+<text x="796" y="416.1" font-size="14" fill="#0f172a" xml:space="preserve"><tspan font-weight="700">Không thấy gì cả</tspan></text>
+<text x="796" y="441.9" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">Gửi ra ngoài (OOB), hoặc ghi</tspan></text>
+<text x="796" y="467.9" font-size="14" fill="#0f172a" xml:space="preserve"><tspan fill="#64748b">vào chỗ đọc được qua web</tspan></text>
+</g>
+<text x="30" y="550" font-size="14" fill="#475569" xml:space="preserve">Dò rẻ trước: liệt kê rồi đọc theo tên. Chỉ dò từng ký tự khi không còn đường nào nhanh hơn.</text>
+</svg>

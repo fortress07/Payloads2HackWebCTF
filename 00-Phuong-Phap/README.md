@@ -14,8 +14,9 @@ Kinh nghiệm chung của dân chơi CTF là người giải nhanh không phải
 | 4 | [Vượt bộ lọc](03-Vuot-Bo-Loc.md) | Khi payload quen thuộc bị chặn |
 | 5 | [Mã hoá và giải mã](04-Ma-Hoa-Va-Giai-Ma.md) | Khi gặp chuỗi lạ, hoặc cần mã hoá payload để lọt bộ lọc |
 | 6 | [Đưa dữ liệu ra ngoài](05-Dua-Du-Lieu-Ra-Ngoai.md) | Khi payload chạy mà không thấy kết quả |
-| 7 | [Sau khi có RCE](06-Sau-Khi-Co-RCE.md) | Khi đã chạy được lệnh nhưng chưa thấy flag |
-| 8 | [Công cụ](08-Cong-Cu.md) | Chuẩn bị đồ nghề trước giải |
+| 7 | [Tìm và lấy flag](09-Tim-Va-Lay-Flag.md) | Khi đã có lỗi trong tay mà chưa biết flag nằm đâu, hoặc chưa đưa được flag ra |
+| 8 | [Sau khi có RCE](06-Sau-Khi-Co-RCE.md) | Khi đã chạy được lệnh: reverse shell, flag chỉ root đọc được, lệnh bị giới hạn |
+| 9 | [Công cụ](08-Cong-Cu.md) | Chuẩn bị đồ nghề trước giải |
 
 ## Ba câu hỏi nên tự hỏi với mọi bài
 

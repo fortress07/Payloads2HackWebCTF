@@ -34,7 +34,8 @@ Repo không dạy lại từ con số không. Mỗi trang có phần "Hiểu nha
 2. Với mỗi giả thuyết, mở thư mục nhóm lỗi tương ứng, đọc mục **Phát hiện nhanh** rồi gửi payload thăm dò rẻ nhất trước.
 3. Payload bị chặn thì đọc [Vượt bộ lọc](00-Phuong-Phap/03-Vuot-Bo-Loc.md) và mục **Vượt bộ lọc** trong trang của nhóm lỗi đó.
 4. Payload chạy mà không thấy kết quả trả về thì xem [Đưa dữ liệu ra ngoài](00-Phuong-Phap/05-Dua-Du-Lieu-Ra-Ngoai.md).
-5. Đã chạy được lệnh mà chưa thấy flag đâu thì xem [Sau khi có RCE](00-Phuong-Phap/06-Sau-Khi-Co-RCE.md).
+5. Đã có lỗi trong tay mà chưa biết flag nằm đâu, hoặc chưa đưa được flag ra, thì xem [Tìm và lấy flag](00-Phuong-Phap/09-Tim-Va-Lay-Flag.md) và mục **Lấy flag** trong trang của nhóm lỗi đó. Mỗi mục **Lấy flag** có payload dò chỗ cất flag và payload đưa flag ra cho từng tình huống, đều đã chạy thử với flag thật.
+6. Đã chạy được lệnh mà cần reverse shell, hoặc flag chỉ root mới đọc được, thì xem [Sau khi có RCE](00-Phuong-Phap/06-Sau-Khi-Co-RCE.md).
 
 Mẹo tra nhanh trên GitHub: nhấn phím `t` để tìm tệp theo tên, hoặc gõ từ khoá vào ô tìm kiếm của repo (ví dụ `jinja2`, `waitfor`, `$regex`).
 
@@ -52,6 +53,7 @@ Mẹo tra nhanh trên GitHub: nhấn phím `t` để tìm tệp theo tên, hoặ
 | [06. Sau khi có RCE](00-Phuong-Phap/06-Sau-Khi-Co-RCE.md) | Tìm flag, reverse shell, đọc tệp khi bị giới hạn lệnh |
 | [07. Nhận diện công nghệ](00-Phuong-Phap/07-Nhan-Dien-Cong-Nghe.md) | Đoán ngôn ngữ, framework từ header, cookie, trang lỗi, và "đặc sản lỗi" của từng nền tảng |
 | [08. Công cụ](00-Phuong-Phap/08-Cong-Cu.md) | Burp Suite và các công cụ nhỏ gọn, không gây ảnh hưởng tới hệ thống của ban tổ chức |
+| [09. Tìm và lấy flag](00-Phuong-Phap/09-Tim-Va-Lay-Flag.md) | Flag hay nằm ở đâu, cách dò theo thứ bạn đang có (lệnh shell, mã ngôn ngữ, đọc tệp, truy vấn, SSRF, XSS, token), cách đưa flag ra và những cái bẫy làm payload đúng trông như sai |
 
 ## Các nhóm lỗ hổng
 
